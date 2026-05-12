@@ -1,0 +1,13 @@
+{
+    "proposal": {
+        "hypothesis": "Stocks outperform after 3 consecutive down days",
+        "time_window": "2y",
+        "symbol": "AAPL"
+    },
+    "result": {
+        "trades": 94,
+        "avg_return": 0.009768370662734989,
+        "win_rate": 0.5531914893617021
+    },
+    "critique": "Methodology looks reasonable"
+}

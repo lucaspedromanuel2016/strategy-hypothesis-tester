@@ -1,0 +1,11 @@
+{
+    "proposal": {
+        "hypothesis": "Stocks rebound after a 3% daily drop within 5 days",
+        "time_window": "2y",
+        "symbol": "AAPL"
+    },
+    "result": {
+        "error": "No signals found"
+    },
+    "critique": "No valid signals \u2014 hypothesis may be too strict."
+}

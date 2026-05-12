@@ -1,0 +1,13 @@
+{
+    "proposal": {
+        "hypothesis": "Stocks rebound after a 3% daily drop within 5 days",
+        "time_window": "2y",
+        "symbol": "AAPL"
+    },
+    "result": {
+        "trades": 94,
+        "avg_return": 0.009768372934667108,
+        "win_rate": 0.5531914893617021
+    },
+    "critique": "Methodology looks reasonable"
+}

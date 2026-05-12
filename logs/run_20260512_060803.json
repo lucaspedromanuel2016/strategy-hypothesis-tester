@@ -1,0 +1,11 @@
+{
+    "proposal": {
+        "hypothesis": "Stocks outperform after 3 consecutive down days",
+        "time_window": "2y",
+        "symbol": "AAPL"
+    },
+    "result": {
+        "error": "No signals found"
+    },
+    "critique": "No valid signals \u2014 hypothesis may be too strict."
+}
